@@ -1,17 +1,16 @@
 # Ya Viene Tech — Web
 
-> **Note:** This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
+> **Note:** This is a personal project developed independently and presented to the Área Metropolitana de Barranquilla (AMB), not an agency or client work. This project targets Barranquilla, Colombia, so its docs and earlier commit history are in Spanish. New commits are in English.
 
-Sitio web de **Ya Viene Tech**, empresa de soluciones informáticas.
+Sitio web personal para presentar **Ya Viene** y otros proyectos de software.
 
 ## Contexto
 
-- `yaviene.yavienetech.com` presenta **Ya Viene**, la app para ver en el mapa dónde viene tu bus y recibir un aviso cuando esté cerca (Barranquilla, piloto con Sobusa).
-- Este repositorio construye la **marca corporativa Ya Viene Tech**: la empresa detrás de Ya Viene y de futuras soluciones de software.
+- `yaviene.yavienetech.com` presenta **Ya Viene**, la app para ver en el mapa dónde viene tu bus y recibir un aviso cuando esté cerca (Barranquilla).
+- Este repositorio aloja la web personal asociada al proyecto Ya Viene.
 
 ## Objetivos
 
-- Identidad de marca Ya Viene Tech (logo, colores, tipografía, tono) coherente con la app Ya Viene.
-- Presentar los servicios de soluciones informáticas.
-- Mostrar Ya Viene como producto insignia.
-- Canal de contacto para empresas.
+- Identidad visual coherente con la app Ya Viene (logo, colores, tipografía, tono).
+- Mostrar Ya Viene como proyecto principal.
+- Canal de contacto directo.
